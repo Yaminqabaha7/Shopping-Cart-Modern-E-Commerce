@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart || Cart Products</title>
+
+    <!-- Main Style -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/all.css" />
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <a href="index.html" class="brand">Shopping Cart</a>
+
+          <nav>
+            <ul id="links">
+              <li><a href="login.html">Sign in</a></li>
+              <li><a href="register.html">Sign up</a></li>
+            </ul>
+
+            <ul id="user_info">
+              <li><a href="#" id="user"></a></li>
+
+              <li class="shopping_cart">
+                <i
+                  style="color: aliceblue; margin-top: 10px"
+                  class="fas fa-shopping-cart"
+                ></i>
+                <span class="badge"></span>
+
+                <div class="carts_products">
+                  <div></div>
+                  <a href="card_products.html">View All Products</a>
+                </div>
+              </li>
+
+              <li><a href="login.html" id="logout">Log Out</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= CART PAGE ================= -->
+    <section class="home">
+      <div class="container">
+        <!-- عنوان الصفحة -->
+        <h2 class="h2card">Your Cart Items</h2>
+
+        <!-- عرض منتجات السلة -->
+        <div id="cartItems" class="products"></div>
+
+        <!-- السعر الإجمالي -->
+        <h2 id="totalPrice" class="total-price h2card"></h2>
+
+        <hr style="margin: 40px 0; border: 1px solid #555" />
+
+        <!-- عرض المفضلة -->
+        <h2 class="h2card" style="margin-top: 30px">Your Favorite Items ❤️</h2>
+
+        <div id="favItems" class="products"></div>
+      </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/carts.js"></script>
+    <script src="js/user.js"></script>
+  </body>
+</html>
